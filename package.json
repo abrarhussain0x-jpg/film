@@ -1,0 +1,12 @@
+{
+  "name": "how-a-seatbelt-locks-in-a-crash",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "9:16 vertical 3D explainer reel rendered by a GitHub Actions sharded render farm",
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "playwright": "1.49.1",
+    "three": "0.169.0"
+  }
+}
